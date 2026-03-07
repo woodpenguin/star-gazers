@@ -3,6 +3,10 @@ using UnityEngine.InputSystem;
 
 public class PlayerShipController : MonoBehaviour
 {
+    [Header("Health")]
+    public int maxHealth = 10;
+    int currentHealth;
+
     [Header("Refs")]
     public RailRunner runner;
     public Transform visual; // mesh child for banking (optional)
@@ -46,6 +50,7 @@ public class PlayerShipController : MonoBehaviour
     void Start()
     {
         if (visual == null) visual = transform;
+        currentHealth = maxHealth;
     }
 
     void Update()
@@ -117,8 +122,8 @@ public class PlayerShipController : MonoBehaviour
         runner.SetTargetSpeed(target);
 
         // Debug spam control is good — keep it optional
-        if (Time.frameCount % 30 == 0)
-            Debug.Log($"Speed: {runner.currentSpeed:F1}");
+        //if (Time.frameCount % 30 == 0)
+        //    Debug.Log($"Speed: {runner.currentSpeed:F1}");
     }
 
     void HandleShooting()
@@ -193,5 +198,35 @@ public class PlayerShipController : MonoBehaviour
         isRolling = true;
         rollTimer = 0f;
         rollDir = Mathf.Sign(direction);
+    }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Enemy"))
+        {
+            Debug.Log("Player hit enemy trigger");
+            TakeDamage(10);
+            Destroy(other.gameObject);
+        }
+    }
+
+    void TakeDamage(int amount)
+    {
+        currentHealth -= amount;
+
+        Debug.Log("Player health: " + currentHealth);
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log("Player died");
+
+        // For now just destroy the ship
+        Destroy(gameObject);
     }
 }
