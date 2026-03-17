@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "D:\\space_gazers\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Enemies\\EnemyCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Enemies\\EnemyCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Player\\PlayerShipController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\PlayerShipController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Player\\FollowCam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\FollowCam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Combat\\Laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Combat\\Laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Player\\FollowCam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\FollowCam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Rails\\RailEnemySpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Rails\\RailEnemySpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Rails\\RailPath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,6 +25,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Rails\\RailRunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Rails\\RailRunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\space_gazers\\Assets\\Scripts\\Enemies\\EnemyCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Enemies\\EnemyCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,20 +38,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "RailEnemySpawner.cs",
+              "DocumentMoniker": "D:\\space_gazers\\Assets\\Scripts\\Rails\\RailEnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rails\\RailEnemySpawner.cs",
+              "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Rails\\RailEnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rails\\RailEnemySpawner.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwCcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T01:44:32.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "EnemyCube.cs",
               "DocumentMoniker": "D:\\space_gazers\\Assets\\Scripts\\Enemies\\EnemyCube.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemies\\EnemyCube.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Enemies\\EnemyCube.cs",
               "RelativeToolTip": "Assets\\Scripts\\Enemies\\EnemyCube.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-07T22:08:40.428Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-07T22:08:40.428Z"
             },
             {
               "$type": "Document",
@@ -57,31 +73,33 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\Combat\\Laser.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Combat\\Laser.cs",
               "RelativeToolTip": "Assets\\Scripts\\Combat\\Laser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T23:25:27.019Z"
+              "WhenOpened": "2026-03-01T23:25:27.019Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "FollowCam.cs",
               "DocumentMoniker": "D:\\space_gazers\\Assets\\Scripts\\Player\\FollowCam.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\FollowCam.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Player\\FollowCam.cs",
               "RelativeToolTip": "Assets\\Scripts\\Player\\FollowCam.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T23:06:23.381Z"
+              "WhenOpened": "2026-03-01T23:06:23.381Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "PlayerShipController.cs",
               "DocumentMoniker": "D:\\space_gazers\\Assets\\Scripts\\Player\\PlayerShipController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerShipController.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Player\\PlayerShipController.cs",
               "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerShipController.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAIBZwI0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAANcAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T23:01:33.161Z",
               "EditorCaption": ""
@@ -94,7 +112,7 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\Rails\\RailRunner.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Rails\\RailRunner.cs",
               "RelativeToolTip": "Assets\\Scripts\\Rails\\RailRunner.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T22:27:39.891Z"
             },
@@ -106,7 +124,7 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\Rails\\RailPath.cs",
               "ToolTip": "D:\\space_gazers\\Assets\\Scripts\\Rails\\RailPath.cs",
               "RelativeToolTip": "Assets\\Scripts\\Rails\\RailPath.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T22:21:55.253Z"
             }
