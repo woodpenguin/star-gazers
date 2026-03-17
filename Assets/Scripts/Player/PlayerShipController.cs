@@ -44,6 +44,10 @@ public class PlayerShipController : MonoBehaviour
     float rollDir = 0f;   // -1 = left, +1 = right
     float cooldownTimer = 0f;
 
+    [Header("Aiming")]
+    public Camera followCamera;
+    public float aimDistance = 2000f;
+
     Vector2 offset;       // x,y offset in runner local space
     Vector2 moveInput;    // cached per-frame
 
@@ -190,7 +194,32 @@ public class PlayerShipController : MonoBehaviour
     void Shoot()
     {
         if (laserPrefab == null || firePoint == null) return;
-        Instantiate(laserPrefab, firePoint.position, firePoint.rotation);
+
+        Vector3 targetPoint;
+
+        if (followCamera != null)
+        {
+            Vector3 screenCenter = new Vector3(Screen.width * 0.5f, Screen.height * 0.5f, 0f);
+            Ray ray = followCamera.ScreenPointToRay(screenCenter);
+
+            if (Physics.Raycast(ray, out RaycastHit hit, aimDistance))
+            {
+                targetPoint = hit.point;
+            }
+            else
+            {
+                targetPoint = ray.origin + ray.direction * aimDistance;
+            }
+        }
+        else
+        {
+            targetPoint = firePoint.position + firePoint.forward * aimDistance;
+        }
+
+        Vector3 shootDir = (targetPoint - firePoint.position).normalized;
+        Quaternion shootRot = Quaternion.LookRotation(shootDir);
+
+        Instantiate(laserPrefab, firePoint.position, shootRot);
     }
 
     void StartRoll(float direction)

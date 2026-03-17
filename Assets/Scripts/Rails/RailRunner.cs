@@ -64,4 +64,22 @@ public class RailRunner : MonoBehaviour
     }
 
     public float GetBaseSpeed() => baseSpeed;
+
+    public int GetCurrentSegment() => segment;
+
+    public Vector3 GetCurrentForward()
+    {
+        if (rail == null || rail.Count < 2) return transform.forward;
+        if (segment >= rail.Count - 1) return transform.forward;
+
+        return (rail.Get(segment + 1).position - transform.position).normalized;
+    }
+
+    public Vector3 GetPointAhead(int segmentsAhead)
+    {
+        if (rail == null || rail.Count == 0) return transform.position;
+
+        int index = Mathf.Clamp(segment + segmentsAhead, 0, rail.Count - 1);
+        return rail.Get(index).position;
+    }
 }
