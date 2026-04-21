@@ -48,6 +48,11 @@ public class PlayerShipController : MonoBehaviour
     public Camera followCamera;
     public float aimDistance = 2000f;
 
+    [Header("UI")]
+    public RectTransform crosshairUI;
+    public float crosshairRangeX = 200f;
+    public float crosshairRangeY = 100f;
+
     Vector2 offset;       // x,y offset in runner local space
     Vector2 moveInput;    // cached per-frame
 
@@ -70,6 +75,17 @@ public class PlayerShipController : MonoBehaviour
         HandleShooting();
         HandleMovement();
         HandleVisuals();
+        UpdateCrosshair();
+    }
+
+    void UpdateCrosshair()
+    {
+        if (crosshairUI == null) return;
+
+        float x = (offset.x / boxWidth) * crosshairRangeX;
+        float y = (offset.y / boxHeight) * crosshairRangeY;
+
+        crosshairUI.anchoredPosition = new Vector2(x, y);
     }
 
     void ReadKeyboardInput()
@@ -199,8 +215,14 @@ public class PlayerShipController : MonoBehaviour
 
         if (followCamera != null)
         {
-            Vector3 screenCenter = new Vector3(Screen.width * 0.5f, Screen.height * 0.5f, 0f);
-            Ray ray = followCamera.ScreenPointToRay(screenCenter);
+            Vector3 screenPoint;
+
+            if (crosshairUI != null)
+                screenPoint = crosshairUI.position;
+            else
+                screenPoint = new Vector3(Screen.width * 0.5f, Screen.height * 0.5f, 0f);
+
+            Ray ray = followCamera.ScreenPointToRay(screenPoint);
 
             if (Physics.Raycast(ray, out RaycastHit hit, aimDistance))
             {
