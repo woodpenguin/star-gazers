@@ -1,10 +1,12 @@
-using System;
 using UnityEngine;
 
 public class RailEnemySpawner : MonoBehaviour
 {
     public RailRunner railRunner;
     public GameObject enemyPrefab;
+
+    [Header("Enemy Prefabs")]
+    public GameObject[] enemyPrefabs;
 
     [Header("Spawn Timing")]
     public float spawnInterval = 2f;
@@ -18,7 +20,7 @@ public class RailEnemySpawner : MonoBehaviour
 
     void Update()
     {
-        if (railRunner == null || enemyPrefab == null) return;
+        if (railRunner == null || enemyPrefab == null || enemyPrefabs.Length == 0) return;
 
         timer += Time.deltaTime;
 
@@ -44,5 +46,12 @@ public class RailEnemySpawner : MonoBehaviour
         Vector3 spawnPos = basePoint + offset;
 
         Instantiate(enemyPrefab, spawnPos, Quaternion.LookRotation(-forward, Vector3.up));
+
+        GameObject prefab = enemyPrefabs[Random.Range(0, enemyPrefabs.Length)];
+
+        Debug.Log($"Spawned Enemy Type: {prefab.name}");
+
+
+        Instantiate(prefab, spawnPos, Quaternion.LookRotation(-forward, Vector3.up));
     }
 }
