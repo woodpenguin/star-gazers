@@ -309,6 +309,7 @@ GameObject:
   - component: {fileID: 320255099}
   - component: {fileID: 320255102}
   - component: {fileID: 320255101}
+  - component: {fileID: 320255103}
   m_Layer: 0
   m_Name: PlayerShip
   m_TagString: Player
@@ -417,6 +418,20 @@ CapsuleCollider:
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &320255103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320255098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e26490f8153ba0e409e2f7b556927c9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 10
+  currentHealth: 0
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -1573,6 +1588,7 @@ MonoBehaviour:
   - {fileID: 1251739307953556302, guid: 584fd86d75720644f90c7e5adff73dfe, type: 3}
   - {fileID: 1251739307953556302, guid: 0104d2a712050c342996e7fa361930a6, type: 3}
   - {fileID: 1251739307953556302, guid: 33bc6574b34ec2c428be0ee3d404c73b, type: 3}
+  - {fileID: 1251739307953556302, guid: 5047c39e8f3bb3444abc724403592853, type: 3}
   spawnInterval: 2
   segmentsAhead: 3
   horizontalRange: 8
